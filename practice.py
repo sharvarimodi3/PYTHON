@@ -21,6 +21,12 @@
 #     print("average =", sum(numbers)/len(numbers))
 # analyze_numbers([10, 20, 30, 40]) 
 
-square = lambda x:x**2
-num = int(input("ENTER A NO. = "))
-print (square(num))
+# square = lambda x:x**2
+# num = int(input("ENTER A NO. = "))
+# print (square(num))
+
+import math
+import random
+n=random.randint(1,100)
+print ("RANDOM NUMBER=",n)
+print ("SQUARE ROOT=",math.sqrt(n))
