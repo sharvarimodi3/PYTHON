@@ -25,8 +25,16 @@
 # num = int(input("ENTER A NO. = "))
 # print (square(num))
 
-import math
-import random
-n=random.randint(1,100)
-print ("RANDOM NUMBER=",n)
-print ("SQUARE ROOT=",math.sqrt(n))
+# import math
+# import random
+# n=random.randint(1,100)
+# print ("RANDOM NUMBER=",n)
+# print ("SQUARE ROOT=",math.sqrt(n))
+
+
+def calculate_salary(basic_salary,bonus=2000):
+    total_salary = basic_salary + bonus
+    return total_salary
+print("EMPLOYEE 1 SALARY : ",calculate_salary(30000,2000))
+print("EMPLOYEE 2 SALARY : ",calculate_salary(basic_salary=30000,bonus=5000))
+print("EMPLOYEE 3 SALARY : ",calculate_salary(25000))
