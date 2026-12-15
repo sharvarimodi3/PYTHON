@@ -40,21 +40,40 @@
 # print("EMPLOYEE 3 SALARY : ",calculate_salary(25000))
 
 
-str1 = input("Enter first string: ")
-str2 = input("Enter second string: ")
+# str1 = input("Enter first string: ")
+# str2 = input("Enter second string: ")
 
-str1 = str1.lower()
-str2 = str2.lower()
+# str1 = str1.lower()
+# str2 = str2.lower()
 
-if len(str1) == len(str2):
-    if sorted(str1) == sorted(str2):
-        print("They are Anagrams")
-    else:
-        print("They are Not Anagrams")
+# if len(str1) == len(str2):
+#     if sorted(str1) == sorted(str2):
+#         print("They are Anagrams")
+#     else:
+#         print("They are Not Anagrams")
+# else:
+#     print("They are Not Anagrams")
+
+# without using sorted function
+str1 = input("Enter first string: ").lower()
+str2 = input("Enter second string: ").lower()
+
+if len(str1) != len(str2):
+    print("Strings are Not Anagrams")
+
 else:
-    print("They are Not Anagrams")
+    count = {}
 
+    for ch in str1:
+        count[ch] = count.get(ch, 0) + 1
 
+    for ch in str2:
+        count[ch] = count.get(ch, 0) - 1
+
+    if all(value == 0 for value in count.values()):
+        print("Strings are Anagrams")
+    else:
+        print("Strings are Not Anagrams")
 
 
 
