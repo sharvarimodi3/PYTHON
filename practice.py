@@ -32,9 +32,29 @@
 # print ("SQUARE ROOT=",math.sqrt(n))
 
 
-def calculate_salary(basic_salary,bonus=2000):
-    total_salary = basic_salary + bonus
-    return total_salary
-print("EMPLOYEE 1 SALARY : ",calculate_salary(30000,2000))
-print("EMPLOYEE 2 SALARY : ",calculate_salary(basic_salary=30000,bonus=5000))
-print("EMPLOYEE 3 SALARY : ",calculate_salary(25000))
+# def calculate_salary(basic_salary,bonus=2000):
+#     total_salary = basic_salary + bonus
+#     return total_salary
+# print("EMPLOYEE 1 SALARY : ",calculate_salary(30000,2000))
+# print("EMPLOYEE 2 SALARY : ",calculate_salary(basic_salary=30000,bonus=5000))
+# print("EMPLOYEE 3 SALARY : ",calculate_salary(25000))
+
+
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+
+str1 = str1.lower()
+str2 = str2.lower()
+
+if len(str1) == len(str2):
+    if sorted(str1) == sorted(str2):
+        print("They are Anagrams")
+    else:
+        print("They are Not Anagrams")
+else:
+    print("They are Not Anagrams")
+
+
+
+
+
