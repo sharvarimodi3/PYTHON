@@ -55,25 +55,31 @@
 #     print("They are Not Anagrams")
 
 # without using sorted function
-str1 = input("Enter first string: ").lower()
-str2 = input("Enter second string: ").lower()
+# str1 = input("Enter first string: ").lower()
+# str2 = input("Enter second string: ").lower()
 
-if len(str1) != len(str2):
-    print("Strings are Not Anagrams")
+# if len(str1) != len(str2):
+#     print("Strings are Not Anagrams")
 
-else:
-    count = {}
+# else:
+#     count = {}
 
-    for ch in str1:
-        count[ch] = count.get(ch, 0) + 1
+#     for ch in str1:
+#         count[ch] = count.get(ch, 0) + 1
 
-    for ch in str2:
-        count[ch] = count.get(ch, 0) - 1
+#     for ch in str2:
+#         count[ch] = count.get(ch, 0) - 1
 
-    if all(value == 0 for value in count.values()):
-        print("Strings are Anagrams")
-    else:
-        print("Strings are Not Anagrams")
+#     if all(value == 0 for value in count.values()):
+#         print("Strings are Anagrams")
+#     else:
+#         print("Strings are Not Anagrams")
 
 
-
+#missing number from a list containing numbers from 1 to N
+n = int(input("Enter the value of N: "))
+numbers = [1, 2, 3, 5, 6]
+total = n * (n + 1) // 2
+actual = sum(numbers)
+missing = total - actual
+print("Missing number is:", missing)
