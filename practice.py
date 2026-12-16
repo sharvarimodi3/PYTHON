@@ -77,9 +77,25 @@
 
 
 #missing number from a list containing numbers from 1 to N
-n = int(input("Enter the value of N: "))
-numbers = [1, 2, 3, 5, 6]
-total = n * (n + 1) // 2
-actual = sum(numbers)
-missing = total - actual
-print("Missing number is:", missing)
+# n = int(input("Enter the value of N: "))
+# numbers = [1, 2, 3, 5, 6]
+# total = n * (n + 1) // 2
+# actual = sum(numbers)
+# missing = total - actual
+# print("Missing number is:", missing)
+
+#longest sequence of consecutive numbers in a list
+numbers = [100, 4, 200, 1, 3, 2]
+num_set = set(numbers)
+longest = []
+for num in num_set:
+    if num - 1 not in num_set:
+        current = num
+        sequence = []
+        while current in num_set:
+            sequence.append(current)
+            current += 1
+        if len(sequence) > len(longest):
+            longest = sequence
+print("Longest consecutive sequence:", longest)
+print("Length:", len(longest))
