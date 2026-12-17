@@ -85,17 +85,40 @@
 # print("Missing number is:", missing)
 
 #longest sequence of consecutive numbers in a list
-numbers = [100, 4, 200, 1, 3, 2]
-num_set = set(numbers)
-longest = []
-for num in num_set:
-    if num - 1 not in num_set:
-        current = num
-        sequence = []
-        while current in num_set:
-            sequence.append(current)
-            current += 1
-        if len(sequence) > len(longest):
-            longest = sequence
-print("Longest consecutive sequence:", longest)
-print("Length:", len(longest))
+# numbers = [100, 4, 200, 1, 3, 2]
+# num_set = set(numbers)
+# longest = []
+# for num in num_set:
+#     if num - 1 not in num_set:
+#         current = num
+#         sequence = []
+#         while current in num_set:
+#             sequence.append(current)
+#             current += 1
+#         if len(sequence) > len(longest):
+#             longest = sequence
+# print("Longest consecutive sequence:", longest)
+# print("Length:", len(longest))
+
+# find all combinations of three numbers in a list whose sum is equal to zero.
+numbers = [-1, 0, 1, 2, -1, -4]
+numbers.sort()
+for i in range(len(numbers) - 2):
+    if i > 0 and numbers[i] == numbers[i - 1]:
+        continue
+    left = i + 1
+    right = len(numbers) - 1
+    while left < right:
+        total = numbers[i] + numbers[left] + numbers[right]
+        if total == 0:
+            print(numbers[i], numbers[left], numbers[right])
+            left += 1
+            right -= 1
+            while left < right and numbers[left] == numbers[left - 1]:
+                left += 1
+            while left < right and numbers[right] == numbers[right + 1]:
+                right -= 1
+        elif total < 0:
+            left += 1
+        else:
+            right -= 1
