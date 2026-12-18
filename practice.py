@@ -124,16 +124,26 @@
         #     right -= 1
 
 # find the maximum possible sum of a continuous subarray
+# numbers = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+# current_sum = numbers[0]
+# max_sum = numbers[0]
+# for i in range(1, len(numbers)):
+#     current_sum = max(numbers[i], current_sum + numbers[i])
+#     max_sum = max(max_sum, current_sum)
+# print("Maximum subarray sum:", max_sum)
 
-numbers = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
-
-current_sum = numbers[0]
-max_sum = numbers[0]
-
-for i in range(1, len(numbers)):
-
-    current_sum = max(numbers[i], current_sum + numbers[i])
-
-    max_sum = max(max_sum, current_sum)
-
-print("Maximum subarray sum:", max_sum)
+# whether a number is a Strong Number
+num = int(input("Enter a number: "))
+original = num
+total = 0
+while num > 0:
+    digit = num % 10
+    fact = 1
+    for i in range(1, digit + 1):
+        fact = fact * i
+    total = total + fact
+    num = num // 10
+if total == original:
+    print("Strong Number")
+else:
+    print("Not a Strong Number")
