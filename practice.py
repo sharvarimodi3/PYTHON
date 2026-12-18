@@ -133,17 +133,31 @@
 # print("Maximum subarray sum:", max_sum)
 
 # whether a number is a Strong Number
-num = int(input("Enter a number: "))
-original = num
-total = 0
-while num > 0:
-    digit = num % 10
-    fact = 1
-    for i in range(1, digit + 1):
-        fact = fact * i
-    total = total + fact
-    num = num // 10
-if total == original:
-    print("Strong Number")
-else:
-    print("Not a Strong Number")
+# num = int(input("Enter a number: "))
+# original = num
+# total = 0
+# while num > 0:
+#     digit = num % 10
+#     fact = 1
+#     for i in range(1, digit + 1):
+#         fact = fact * i
+#     total = total + fact
+#     num = num // 10
+# if total == original:
+#     print("Strong Number")
+# else:
+#     print("Not a Strong Number")
+
+# GCD and LCM of two numbers without using built-in functions
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+num1 = a
+num2 = b
+while b != 0:
+    temp = b
+    b = a % b
+    a = temp
+gcd = a
+lcm = (num1 * num2) // gcd
+print("GCD:", gcd)
+print("LCM:", lcm)
